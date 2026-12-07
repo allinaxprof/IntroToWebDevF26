@@ -70,7 +70,7 @@ Instead of typing the products into every page, I'll keep **one array of product
 - Used across the site: borders, buttons, sale tags, navbar dropdowns, product image borders
 - Colors will be picked from a list so they always look good with the main purple, instead of totally random hex codes
 
-### 5. Fake wallet (stretch, if more is needed)
+### 5. Fake wallet (if time)
 
 - The cart page gives you a random amount of fake money, saved in `localStorage` so it doesn't change on every refresh
 - "Place Order" checks if you can afford it, subtracts the total from the wallet, and empties the cart
